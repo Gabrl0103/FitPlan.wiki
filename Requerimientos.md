@@ -55,17 +55,5 @@ Los requerimientos no funcionales describen las restricciones de calidad, rendim
 | RNF-10 | El sistema debe aplicar principios de encapsulamiento, herencia y polimorfismo de forma coherente en el modelo de dominio. | Mantenibilidad |
 | RNF-11 | La aplicación debe tener un archivo de configuración separado (`DatabaseConnection.java`) para los parámetros de conexión a la base de datos. | Mantenibilidad |
 
----
-
-## Resumen por Prioridad
-
-| Prioridad | Funcionales | No Funcionales |
-|---|---|---|
-| Alta | 10 | 5 |
-| Media | 5 | 4 |
-| Baja | 2 | 2 |
-| **Total** | **17** | **11** |
-
----
 
 > [← Inicio](Home) | [Historias de Usuario →](Historias-de-Usuario)
