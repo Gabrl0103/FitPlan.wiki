@@ -78,13 +78,13 @@ El archivo `src/main/resources/styles/app.css` define todas las clases de estilo
 
 ```
 ┌────────────────────────────────────────┐
-│                FitPlan                  │  ← brand-title (azul, 36px)
-│    Sistema de Planificación Física      │  ← brand-subtitle (gris)
+│                FitPlan                  │  
+│    Sistema de Planificación Física      │   
 ├────────────────────────────────────────┤
 │                                        │
-│  Correo electrónico                    │  ← field-label
+│  Correo electrónico                    │  
 │  ┌──────────────────────────────────┐  │
-│  │  correo@ejemplo.com              │  │  ← input-field
+│  │  correo@ejemplo.com              │  │  
 │  └──────────────────────────────────┘  │
 │                                        │
 │  Contraseña                            │
@@ -93,13 +93,13 @@ El archivo `src/main/resources/styles/app.css` define todas las clases de estilo
 │  └──────────────────────────────────┘  │
 │                                        │
 │  ┌──────────────────────────────────┐  │
-│  │        INICIAR SESION            │  │  ← btn-primary (ancho completo)
+│  │        INICIAR SESION            │  │  
 │  └──────────────────────────────────┘  │
 │                                        │
-│     ¿No tienes cuenta? Regístrate      │  ← link-text
+│     ¿No tienes cuenta? Regístrate      │  
 │                                        │
 └────────────────────────────────────────┘
-  Tamaño: 440 × 520px
+
 ```
 
 ---
@@ -129,7 +129,7 @@ El archivo `src/main/resources/styles/app.css` define todas las clases de estilo
 │  └──────────────────────────────────┘  │
 │     ¿Ya tienes cuenta? Inicia sesión   │
 └────────────────────────────────────────┘
-  Tamaño: 440 × 580px
+ 
 ```
 
 ---
@@ -154,7 +154,7 @@ El archivo `src/main/resources/styles/app.css` define todas las clases de estilo
 │  [Cerrar     │  │ Ver rutina completa  │                    │
 │   sesión]    │  └──────────────────────┘                    │
 └──────────────┴────────────────────────────────────────────┘
-  Tamaño: 960 × 640px
+  
 ```
 
 ---
