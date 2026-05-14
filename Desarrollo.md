@@ -72,7 +72,6 @@ fitplan/
                 └── app.css
 
 ---
----
 
 ## Vistas
 
@@ -192,7 +191,6 @@ public class SessionManager {
 | `esEdadValida(int)` | Rango 10 a 100 años |
 | `noEsVacio(String)` | No nulo y no solo espacios |
 
----
 
 ---
 
