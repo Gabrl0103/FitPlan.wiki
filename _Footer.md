@@ -57,10 +57,10 @@ Desarrollar un sistema de escritorio en Java que permita a los usuarios registra
 |---|---|---|
 | Java | 11+ | Lenguaje principal de desarrollo |
 | JavaFX | 17.0.2 | Interfaz gráfica de usuario |
-| SQLite | 3.43.0 | Base de datos local embebida |
+| SQLite | 3.43.0 | Base de datos local |
 | JDBC | — | Capa de acceso a base de datos |
 | Maven | 3.6+ | Gestión de dependencias y build |
-| SHA-256 | — | Cifrado de contraseñas |
+
 
 ---
 
@@ -84,9 +84,6 @@ View  →  Controller  →  Model
 |---|---|---|
 | Administrador | admin@fitplan.com | admin123 |
 
-> La contraseña del administrador se almacena como hash SHA-256 en la base de datos.
-
----
 
 ## Cómo Ejecutar el Proyecto
 
