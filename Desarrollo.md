@@ -72,6 +72,7 @@ fitplan/
                 └── app.css
 
 ---
+---
 
 ## Vistas
 
@@ -136,6 +137,62 @@ private void actualizarGrafica(List<RegistroProgreso> registros) {
     grafica.getData().add(serie);
 }
 ```
+
+---
+
+## Utilidades
+
+### `PasswordUtil` — Cifrado SHA-256
+
+```java
+public static String hashPassword(String plainPassword) {
+    MessageDigest digest = MessageDigest.getInstance("SHA-256");
+    byte[] encodedHash = digest.digest(plainPassword.getBytes());
+    StringBuilder hexString = new StringBuilder();
+    for (byte b : encodedHash) {
+        String hex = Integer.toHexString(0xff & b);
+        if (hex.length() == 1) hexString.append('0');
+        hexString.append(hex);
+    }
+    return hexString.toString();
+}
+```
+
+### `SessionManager` — Patrón Singleton
+
+```java
+public class SessionManager {
+
+    private static SessionManager instance;
+    private Usuario usuarioActual;
+
+    private SessionManager() {}
+
+    public static SessionManager getInstance() {
+        if (instance == null) {
+            instance = new SessionManager();
+        }
+        return instance;
+    }
+
+    public void iniciarSesion(Usuario usuario) { this.usuarioActual = usuario; }
+    public void cerrarSesion()                 { this.usuarioActual = null; }
+    public boolean haySesionActiva()           { return usuarioActual != null; }
+}
+```
+
+### `ValidacionUtil` — Validaciones Estáticas
+
+| Método | Regla |
+|---|---|
+| `esCorreoValido(String)` | Expresión regular `^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,}$` |
+| `esContrasenaValida(String)` | Longitud mínima de 8 caracteres |
+| `esPesoValido(double)` | Rango 30.0 a 300.0 kg |
+| `esAlturaValida(double)` | Rango 100.0 a 250.0 cm |
+| `esEdadValida(int)` | Rango 10 a 100 años |
+| `noEsVacio(String)` | No nulo y no solo espacios |
+
+---
 
 ---
 
