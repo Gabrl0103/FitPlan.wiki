@@ -7,9 +7,9 @@
 ## Índice
 
 - [Estructura del Proyecto](#estructura-del-proyecto)
+- [Punto de Entrada](#punto-de-entrada)
+- [Modelos](#modelos)
 - [Vistas](#vistas)
-- [Utilidades](#utilidades)
-
 
 ---
 
@@ -70,6 +70,126 @@ fitplan/
         └── resources/
             └── styles/
                 └── app.css
+```
+
+**Conteo de archivos por capa:**
+
+| Capa | Archivos |
+|---|---|
+| model | 9 |
+| controller | 6 |
+| view | 10 |
+| dao | 5 |
+| database | 2 |
+| util | 3 |
+| resources | 1 |
+| **Total** | **36** |
+
+---
+
+## Punto de Entrada
+
+### `App.java`
+
+Clase principal que extiende `javafx.application.Application`. Inicializa la base de datos y lanza la primera vista.
+
+```java
+public class App extends Application {
+
+    @Override
+    public void start(Stage primaryStage) {
+        DatabaseInitializer.initialize();
+        ViewManager.getInstance().setPrimaryStage(primaryStage);
+        primaryStage.setResizable(true);
+        primaryStage.show();
+        ViewManager.getInstance().mostrarLogin();
+    }
+
+    public static void main(String[] args) {
+        launch(args);
+    }
+}
+```
+
+**Flujo de inicio:**
+1. `DatabaseInitializer.initialize()` crea las tablas e inserta datos semilla si no existen.
+2. `ViewManager.getInstance()` registra el `Stage` principal.
+3. Se muestra la pantalla de login como punto de entrada al usuario.
+
+---
+
+## Modelos
+
+Los modelos son clases Java puras (POJOs) que representan las entidades del dominio.
+
+### Jerarquía y herencia
+
+```java
+// Clase abstracta base
+public abstract class Usuario {
+    private int id;
+    private String nombre;
+    private String correo;
+    private String contrasena;
+    private boolean activo;
+
+    public abstract String getRol();  // Polimorfismo
+}
+
+// Subclase: usuario regular
+public class UsuarioRegular extends Usuario {
+    private PerfilFisico perfilFisico;
+
+    @Override
+    public String getRol() { return "usuario"; }
+
+    public boolean tienePerfilCompleto() {
+        return perfilFisico != null;
+    }
+}
+
+// Subclase: administrador
+public class Administrador extends Usuario {
+    @Override
+    public String getRol() { return "admin"; }
+}
+```
+
+### Cálculo de IMC en `PerfilFisico`
+
+```java
+public double calcularIMC() {
+    double alturaMetros = altura / 100.0;
+    return peso / (alturaMetros * alturaMetros);
+}
+
+public String clasificarIMC() {
+    double imc = calcularIMC();
+    if (imc < 18.5) return "Bajo peso";
+    if (imc < 25.0) return "Normal";
+    if (imc < 30.0) return "Sobrepeso";
+    return "Obesidad";
+}
+```
+
+### Enumeración `ObjetivoFisico`
+
+```java
+public enum ObjetivoFisico {
+    MASA_MUSCULAR("Ganar masa muscular"),
+    PERDER_GRASA("Perder grasa"),
+    RESISTENCIA("Mejorar resistencia");
+
+    private final String descripcion;
+
+    ObjetivoFisico(String descripcion) {
+        this.descripcion = descripcion;
+    }
+}
+```
+
+---
+
 
 ---
 
@@ -139,114 +259,6 @@ private void actualizarGrafica(List<RegistroProgreso> registros) {
 
 ---
 
-## Utilidades
-
-### `PasswordUtil` — Cifrado SHA-256
-
-```java
-public static String hashPassword(String plainPassword) {
-    MessageDigest digest = MessageDigest.getInstance("SHA-256");
-    byte[] encodedHash = digest.digest(plainPassword.getBytes());
-    StringBuilder hexString = new StringBuilder();
-    for (byte b : encodedHash) {
-        String hex = Integer.toHexString(0xff & b);
-        if (hex.length() == 1) hexString.append('0');
-        hexString.append(hex);
-    }
-    return hexString.toString();
-}
-```
-
-### `SessionManager` — Patrón Singleton
-
-```java
-public class SessionManager {
-
-    private static SessionManager instance;
-    private Usuario usuarioActual;
-
-    private SessionManager() {}
-
-    public static SessionManager getInstance() {
-        if (instance == null) {
-            instance = new SessionManager();
-        }
-        return instance;
-    }
-
-    public void iniciarSesion(Usuario usuario) { this.usuarioActual = usuario; }
-    public void cerrarSesion()                 { this.usuarioActual = null; }
-    public boolean haySesionActiva()           { return usuarioActual != null; }
-}
-```
-
-### `ValidacionUtil` — Validaciones Estáticas
-
-| Método | Regla |
-|---|---|
-| `esCorreoValido(String)` | Expresión regular `^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,}$` |
-| `esContrasenaValida(String)` | Longitud mínima de 8 caracteres |
-| `esPesoValido(double)` | Rango 30.0 a 300.0 kg |
-| `esAlturaValida(double)` | Rango 100.0 a 250.0 cm |
-| `esEdadValida(int)` | Rango 10 a 100 años |
-| `noEsVacio(String)` | No nulo y no solo espacios |
-
-
----
-
-## Utilidades
-
-### `PasswordUtil` — Cifrado SHA-256
-
-```java
-public static String hashPassword(String plainPassword) {
-    MessageDigest digest = MessageDigest.getInstance("SHA-256");
-    byte[] encodedHash = digest.digest(plainPassword.getBytes());
-    StringBuilder hexString = new StringBuilder();
-    for (byte b : encodedHash) {
-        String hex = Integer.toHexString(0xff & b);
-        if (hex.length() == 1) hexString.append('0');
-        hexString.append(hex);
-    }
-    return hexString.toString();
-}
-```
-
-### `SessionManager` — Patrón Singleton
-
-```java
-public class SessionManager {
-
-    private static SessionManager instance;
-    private Usuario usuarioActual;
-
-    private SessionManager() {}
-
-    public static SessionManager getInstance() {
-        if (instance == null) {
-            instance = new SessionManager();
-        }
-        return instance;
-    }
-
-    public void iniciarSesion(Usuario usuario) { this.usuarioActual = usuario; }
-    public void cerrarSesion()                 { this.usuarioActual = null; }
-    public boolean haySesionActiva()           { return usuarioActual != null; }
-}
-```
-
-### `ValidacionUtil` — Validaciones Estáticas
-
-| Método | Regla |
-|---|---|
-| `esCorreoValido(String)` | Expresión regular `^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,}$` |
-| `esContrasenaValida(String)` | Longitud mínima de 8 caracteres |
-| `esPesoValido(double)` | Rango 30.0 a 300.0 kg |
-| `esAlturaValida(double)` | Rango 100.0 a 250.0 cm |
-| `esEdadValida(int)` | Rango 10 a 100 años |
-| `noEsVacio(String)` | No nulo y no solo espacios |
-
----
 
 ### Comandos de Uso
 
