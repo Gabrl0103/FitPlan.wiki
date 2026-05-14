@@ -72,18 +72,6 @@ fitplan/
                 └── app.css
 ```
 
-**Conteo de archivos por capa:**
-
-| Capa | Archivos |
-|---|---|
-| model | 9 |
-| controller | 6 |
-| view | 10 |
-| dao | 5 |
-| database | 2 |
-| util | 3 |
-| resources | 1 |
-| **Total** | **36** |
 
 ---
 
