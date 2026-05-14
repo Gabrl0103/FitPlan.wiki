@@ -11,8 +11,6 @@
 | [Requerimientos](Requerimientos) | Funcionales y no funcionales |
 | [Historias de Usuario](Historias-de-Usuario) | Tabla HU con criterios de aceptación |
 | [Diagramas UML](Diagramas-UML) | Contexto, componentes, clases, paquetes, despliegue |
-| [Arquitectura](Arquitectura) | MVC, capas, organización de paquetes |
-| [Base de Datos](Base-de-Datos) | Modelo relacional, tablas, script SQL |
 | [Diseño de Interfaces](Diseño-de-Interfaces) | Wireframes y descripción de vistas |
 | [Desarrollo](Desarrollo) | Estructura, código, DAO, controladores, modelos |
 | [Conclusiones](Conclusiones) | Resultados y mejoras futuras |
