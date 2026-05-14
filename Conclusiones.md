@@ -10,7 +10,6 @@
 - [Cumplimiento de Objetivos](#cumplimiento-de-objetivos)
 - [Principios Aplicados](#principios-aplicados)
 - [Dificultades Encontradas](#dificultades-encontradas)
-- [Mejoras Futuras](#mejoras-futuras)
 
 ---
 
@@ -59,8 +58,7 @@ A lo largo del desarrollo se aplicaron de forma consistente los siguientes princ
 | **Polimorfismo** | `getRol()` es abstracto en `Usuario` y sobrescrito con comportamiento específico en cada subclase |
 | **Singleton** | `DatabaseConnection`, `SessionManager` y `ViewManager` garantizan instancia única |
 | **Factory Method** | `mapearUsuario()` en `UsuarioDAO` decide la subclase a instanciar según el rol de la base de datos |
-| **DRY (Don't Repeat Yourself)** | `SidebarComponent` es reutilizado en todas las vistas autenticadas en lugar de duplicar código |
-| **Separación de responsabilidades** | Cada capa tiene una función única; ninguna vista accede directamente a SQL |
+| **Separación de responsabilidades** | Cada capa tiene una función única.|
 
 ---
 
@@ -68,44 +66,13 @@ A lo largo del desarrollo se aplicaron de forma consistente los siguientes princ
 
 | Dificultad | Solución Aplicada |
 |---|---|
-| Navegación entre pantallas en JavaFX sin FXML | Se implementó el patrón Singleton en `ViewManager` para centralizar el control del `Stage` |
-| Evitar múltiples conexiones simultáneas a SQLite | Se aplicó el patrón Singleton en `DatabaseConnection` |
+| Navegación entre pantallas en JavaFX | Se implementó el patrón Singleton en `ViewManager` para centralizar el control del `Stage` |
 | Mantener la sesión del usuario activo entre vistas | Se implementó `SessionManager` como Singleton con limpieza al logout |
 | Distinguir subclases al leer usuarios de la base de datos | Se implementó el Factory Method en `mapearUsuario()` del DAO |
 | Calcular correctamente la distribución de macronutrientes | Se investigó la fórmula de Harris-Benedict y se ajustaron los factores por objetivo |
 
 ---
 
-## Mejoras Futuras
-
-### Corto Plazo
-
-| Mejora | Justificación |
-|---|---|
-| Exportar historial de progreso a PDF | Permite al usuario llevar un registro físico de su evolución |
-| Temporizador visual de descanso entre ejercicios | Mejora la usabilidad durante el entrenamiento activo |
-| Búsqueda y filtrado en el historial de rutinas | Facilita la consulta cuando el historial es extenso |
-| Validación de correo duplicado en tiempo real | Mejor experiencia de usuario en el formulario de registro |
-
-### Mediano Plazo
-
-| Mejora | Justificación |
-|---|---|
-| Migración de SQLite a MySQL | Permitiría soporte multiusuario real en red local |
-| Módulo de metas con fecha límite | Estructurar objetivos con plazos y porcentaje de avance |
-| Cifrado AES del archivo `fitplan.db` | Protección adicional de los datos físicos del usuario |
-| Notificaciones de recordatorio de entrenamiento | Aumenta la constancia del usuario |
-
-### Largo Plazo
-
-| Mejora | Justificación |
-|---|---|
-| Versión web con Spring Boot + React | Eliminar la dependencia de instalación local |
-| Integración con APIs de wearables (Fitbit, Garmin) | Sincronización automática de datos físicos reales |
-| Ajuste dinámico de rutinas con inteligencia artificial | Adaptar el plan de entrenamiento al progreso real registrado |
-| Módulo social con seguimiento entre usuarios | Motivación mediante comparación y comunidad |
-
----
 
 ## Reflexión Final
 
