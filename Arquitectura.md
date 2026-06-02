@@ -10,30 +10,19 @@ FitPlan implementa **arquitectura en capas** con **MVC**. Las dependencias fluye
 
 ```
 ┌─────────────────────────────────────┐
-│      CAPA DE PRESENTACIÓN           │  JavaFX — Vistas
+│      CAPA DE PRESENTACIÓN           │  Vistas - Interfaz
 ├─────────────────────────────────────┤
-│      CAPA DE NEGOCIO                │  Controllers
+│      CAPA DE NEGOCIO                │  Controladores
 ├─────────────────────────────────────┤
 │      CAPA DE MODELO                 │  Entidades del dominio
 ├─────────────────────────────────────┤
-│      CAPA DE ACCESO A DATOS         │  DAOs — SQL encapsulado
+│      CAPA DE ACCESO A DATOS         │  SQL encapsulado
 ├─────────────────────────────────────┤
 │      CAPA DE INFRAESTRUCTURA        │  DatabaseConnection
 ├─────────────────────────────────────┤
 │      UTILIDADES TRANSVERSALES       │  PasswordUtil, SessionManager
 └─────────────────────────────────────┘
 ```
-
----
-
-## Principios SOLID
-
-| Principio | Aplicación |
-|---|---|
-| **SRP** | Cada clase tiene una única responsabilidad |
-| **OCP** | Usuario abstracta: extensible sin modificar |
-| **LSP** | UsuarioRegular y Administrador sustituyen a Usuario |
-| **DIP** | Controllers dependen de DAOs, no de SQL directo |
 
 ---
 
@@ -96,11 +85,8 @@ src/main/java/com/fitplan/
 | ViewManager | Singleton de navegación entre pantallas |
 | SidebarComponent | Barra lateral reutilizable en todas las vistas |
 | DatabaseConnection | Singleton JDBC con PRAGMA foreign_keys = ON |
-| DatabaseInitializer | DDL + datos semilla idempotentes |
-| SessionManager | Estado de sesión activa, se limpia al logout |
-| AuthController | Login con SHA-256, registro, logout |
+| SessionManager | Estado de sesión activa |
+| AuthController | Login, registro, logout |
 | RutinaController | Generación aleatoria de rutinas por objetivo |
-| NutricionController | TMB Harris-Benedict + ajuste del enum |
-| UsuarioDAO | CRUD usuarios + Factory Method por rol |
-| ObjetivoFisico | Enum con ajuste calórico embebido (OCP) |
+| ObjetivoFisico | Enum con ajuste calóricos |
 | RecomendacionNutricional | Value Object inmutable |
