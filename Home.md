@@ -9,10 +9,9 @@
 | Sección | Descripción |
 |---|---|
 | [Requerimientos](Requerimientos) | RF y RNF con tabla y prioridades |
-| [Historias de Usuario](Historias-de-Usuario) | 11 HU con criterios de aceptación |
-| [Diagramas UML](Diagramas-UML) | 5 vistas arquitectónicas con Mermaid |
-| [Arquitectura](Arquitectura) | MVC, capas, SOLID, patrones de diseño |
-| [Diseño de Interfaces](Diseño-de-Interfaces) | Wireframes y sistema de estilos |
+| [Historias de Usuario](Historias-de-Usuario) | 11 Historias de Usuario |
+| [Diagramas UML](Diagramas-UML) | 5 vistas hechas en Visual Paradigm |
+| [Arquitectura](Arquitectura) | MVC, capas, patrones de diseño |
 | [Desarrollo](Desarrollo) | Estructura, código, patrones implementados |
 | [Conclusiones](Conclusiones) | Resultados y mejoras futuras |
 
