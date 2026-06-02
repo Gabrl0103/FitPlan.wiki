@@ -1,6 +1,6 @@
 # Arquitectura del Software — FitPlan 
 
-> [← Diagramas UML](Diagramas-UML) | [Base de Datos →](Base-de-Datos)
+> [← Diagramas UML](Diagramas-UML) 
 
 ---
 
