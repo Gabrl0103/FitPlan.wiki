@@ -15,7 +15,7 @@
 
 Los requerimientos funcionales describen las capacidades que el sistema debe proveer al usuario.
 
-| ID | Requerimiento | LOL |
+| ID | Requerimiento 
 |---|---|---|
 | RF-01 | El sistema debe permitir el registro de nuevos usuarios con nombre, correo electrónico, contraseña y rol asignado. 
 | RF-02 | El sistema debe permitir el inicio de sesión mediante correo electrónico y contraseña, validando credenciales contra la base de datos. 
