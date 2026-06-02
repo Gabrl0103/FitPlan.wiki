@@ -30,7 +30,6 @@
 | Java | 11 | Lenguaje principal |
 | JavaFX | 17.0.2 | Interfaz gráfica |
 | SQLite | 3.43.0 | Base de datos local |
-| JDBC | — | Acceso a datos |
 | Maven | 3.6+ | Build y dependencias |
 
 ---
