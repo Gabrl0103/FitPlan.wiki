@@ -24,16 +24,15 @@ Los requerimientos funcionales describen las capacidades que el sistema debe pro
 | RF-05 | El sistema debe generar una rutina de entrenamiento según el objetivo físico del usuario: ganar masa muscular, perder grasa o mejorar resistencia. 
 | RF-06 | Cada rutina generada debe contener: nombre del ejercicio, series, repeticiones, tiempo de descanso y grupo muscular trabajado. 
 | RF-07 | El sistema debe permitir al usuario consultar el historial de rutinas que le han sido asignadas, ordenadas por fecha descendente. 
-| RF-08 | El sistema debe generar recomendaciones nutricionales básicas (distribución de macronutrientes y consumo calórico estimado) según el perfil y objetivo del usuario. 
-| RF-09 | El sistema debe permitir al usuario registrar mediciones corporales periódicas: peso actual, fecha y notas opcionales. 
-| RF-10 | El sistema debe mostrar una gráfica de evolución de peso a lo largo del tiempo usando los registros de progreso. 
-| RF-11 | El sistema debe mostrar estadísticas básicas del usuario: número de rutinas completadas, peso actual e IMC. 
-| RF-12 | El sistema debe permitir al administrador listar, activar y desactivar cuentas de usuario. 
-| RF-13 | El sistema debe permitir al administrador visualizar todos los usuarios registrados con su información básica. 
-| RF-14 | El sistema debe validar todos los formularios antes de procesar información: campos obligatorios, formatos correctos y rangos válidos. 
-| RF-15 | El sistema debe permitir el cierre de sesión seguro.
-| RF-16 | El sistema debe diferenciar la interfaz y las opciones disponibles según el rol del usuario autenticado (admin vs. usuario regular). 
-| RF-17 | El sistema debe permitir al usuario marcar una rutina como completada en el día actual. 
+| RF-08 | El sistema debe permitir al usuario registrar mediciones corporales periódicas: peso actual, fecha y notas opcionales. 
+| RF-09 | El sistema debe mostrar una gráfica de evolución de peso a lo largo del tiempo usando los registros de progreso. 
+| RF-10 | El sistema debe mostrar estadísticas básicas del usuario: número de rutinas completadas, peso actual e IMC. 
+| RF-11 | El sistema debe permitir al administrador listar, activar y desactivar cuentas de usuario. 
+| RF-12 | El sistema debe permitir al administrador visualizar todos los usuarios registrados con su información básica. 
+| RF-13 | El sistema debe validar todos los formularios antes de procesar información: campos obligatorios, formatos correctos y rangos válidos. 
+| RF-14 | El sistema debe permitir el cierre de sesión seguro.
+| RF-15 | El sistema debe diferenciar la interfaz y las opciones disponibles según el rol del usuario autenticado (admin vs. usuario regular). 
+| RF-16 | El sistema debe permitir al usuario marcar una rutina como completada en el día actual. 
 ---
 
 ## Requerimientos No Funcionales
