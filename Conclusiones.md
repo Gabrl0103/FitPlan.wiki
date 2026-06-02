@@ -1,4 +1,4 @@
-# Conclusiones — FitPlan v2.0
+# Conclusiones — FitPlan 
 
 ---
 
