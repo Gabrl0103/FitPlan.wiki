@@ -46,11 +46,9 @@ Los requerimientos no funcionales describen las restricciones de calidad, rendim
 | RNF-03 | El sistema debe seguir el patrón de arquitectura MVC de forma consistente en todos sus módulos. 
 | RNF-04 | El código fuente debe estar organizado en paquetes que reflejen claramente la capa arquitectónica a la que pertenecen. 
 | RNF-05 | La interfaz gráfica debe ser desarrollada con JavaFX y seguir un diseño limpio, consistente y usable sin capacitación. 
-| RNF-06 | El sistema debe ser capaz de manejar hasta 100 usuarios registrados sin degradación perceptible del rendimiento. 
-| RNF-07 | Todos los errores de base de datos deben ser capturados mediante manejo de excepciones y mostrados con mensajes comprensibles al usuario. 
-| RNF-08 | La base de datos debe ser SQLite para facilitar la portabilidad sin necesidad de servidor externo. 
-| RNF-09 | El sistema debe aplicar principios de encapsulamiento, herencia y polimorfismo de forma coherente en el modelo de dominio. 
-| RNF-10 | La aplicación debe tener un archivo de configuración separado (`DatabaseConnection.java`) para los parámetros de conexión a la base de datos. 
+| RNF-06 | El sistema debe ser capaz de manejar hasta 10 usuarios registrados sin degradación en el rendimiento.
+| RNF-07 | La base de datos debe ser SQLite para facilitar la portabilidad sin necesidad de servidor externo. 
+| RNF-08 | El sistema debe aplicar principios de encapsulamiento, herencia y polimorfismo.
 
 
 > [← Inicio](Home) | [Historias de Usuario →](Historias-de-Usuario)
