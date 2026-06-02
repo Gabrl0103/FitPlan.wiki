@@ -1,87 +1,55 @@
-# Conclusiones
-
-> [← Desarrollo](Desarrollo) | [Inicio →](Home)
-
----
-
-## Índice
-
-- [Resultados Obtenidos](#resultados-obtenidos)
-- [Cumplimiento de Objetivos](#cumplimiento-de-objetivos)
-- [Principios Aplicados](#principios-aplicados)
-- [Dificultades Encontradas](#dificultades-encontradas)
+# Conclusiones — FitPlan v2.0
 
 ---
 
 ## Resultados Obtenidos
 
-FitPlan fue desarrollado como proyecto final de la materia Diseño de Software, cumpliendo con los requerimientos funcionales y no funcionales establecidos en la planificación inicial.
-
-El sistema entregado es una aplicación de escritorio completamente funcional que permite a los usuarios:
-
-- Registrarse, autenticarse y gestionar su sesión de forma segura.
-- Registrar y actualizar su perfil físico con cálculo automático de IMC.
-- Generar rutinas de entrenamiento personalizadas según su objetivo.
-- Consultar recomendaciones nutricionales calculadas con la fórmula de Harris-Benedict.
-- Registrar mediciones periódicas y visualizar su evolución en una gráfica de línea.
-- Acceder a un historial de rutinas generadas.
-
-El administrador dispone de un panel de gestión para activar y desactivar cuentas de usuario.
-
----
-
-## Cumplimiento de Objetivos
+FitPlan cumple todos los requerimientos funcionales y no funcionales:
 
 | Objetivo | Estado |
 |---|---|
-| Módulo de autenticación con roles diferenciados | Completado |
-| Formulario de perfil físico con validaciones | Completado |
-| Motor de generación de rutinas por objetivo | Completado |
-| Módulo de recomendaciones nutricionales (Harris-Benedict) | Completado |
-| Módulo de seguimiento de progreso con gráfica | Completado |
-| Historial de rutinas del usuario | Completado |
-| Panel de administración con gestión de cuentas | Completado |
-| Persistencia de datos con SQLite | Completado |
-| Aplicación del patrón MVC en toda la aplicación | Completado |
+| Autenticación con roles diferenciados | Completado |
+| Perfil físico con cálculo de IMC | Completado |
+| Generación de rutinas por objetivo | Completado |
+| Recomendaciones nutricionales Harris-Benedict | Completado |
+| Seguimiento de progreso con gráfica | Completado |
+| Panel de administración | Completado |
+| Patrón MVC en toda la arquitectura | Completado |
+| Persistencia SQLite | Completado |
 
 ---
 
 ## Principios Aplicados
 
-A lo largo del desarrollo se aplicaron de forma consistente los siguientes principios y patrones de diseño:
-
-| Principio / Patrón | Aplicación Concreta |
+| Principio / Patrón | Aplicación |
 |---|---|
-| **MVC** | Separación estricta entre vistas JavaFX, controladores de negocio y modelos de dominio |
-| **Herencia** | `UsuarioRegular` y `Administrador` extienden la clase abstracta `Usuario` |
-| **Encapsulamiento** | Todos los atributos de las clases de modelo son privados con acceso controlado |
-| **Polimorfismo** | `getRol()` es abstracto en `Usuario` y sobrescrito con comportamiento específico en cada subclase |
-| **Singleton** | `DatabaseConnection`, `SessionManager` y `ViewManager` garantizan instancia única |
-| **Factory Method** | `mapearUsuario()` en `UsuarioDAO` decide la subclase a instanciar según el rol de la base de datos |
-| **Separación de responsabilidades** | Cada capa tiene una función única.|
+| MVC | Separación estricta vista — controlador — modelo |
+| Herencia | UsuarioRegular y Administrador extienden Usuario abstracta |
+| Encapsulamiento | Atributos privados en todas las entidades |
+| Polimorfismo | getRol() sobrescrito en cada subclase |
+| Singleton | DatabaseConnection, SessionManager, ViewManager |
+| Factory Method | mapearUsuario() en UsuarioDAO |
+| OCP | ObjetivoFisico enum con ajuste calórico |
+
 
 ---
 
-## Dificultades Encontradas
+## Mejoras Futuras
 
-| Dificultad | Solución Aplicada |
-|---|---|
-| Navegación entre pantallas en JavaFX | Se implementó el patrón Singleton en `ViewManager` para centralizar el control del `Stage` |
-| Mantener la sesión del usuario activo entre vistas | Se implementó `SessionManager` como Singleton con limpieza al logout |
-| Distinguir subclases al leer usuarios de la base de datos | Se implementó el Factory Method en `mapearUsuario()` del DAO |
-| Calcular correctamente la distribución de macronutrientes | Se investigó la fórmula de Harris-Benedict y se ajustaron los factores por objetivo |
+### Corto Plazo
+- Exportar historial de progreso a PDF
+
+### Mediano Plazo
+- Migración a MySQL
+- Módulo de metas con fecha límite
+
+### Largo Plazo
+- Versión web con Spring Boot + React
+- Integración con APIs
+- Ajuste dinámico de rutinas con inteligencia artificial
 
 ---
-
 
 ## Reflexión Final
 
-El desarrollo de FitPlan demostró que los conceptos académicos de Diseño de Software —arquitectura en capas, patrón MVC, orientación a objetos y modelado UML— tienen aplicación directa y concreta en el desarrollo de software real.
-
-La correcta separación de responsabilidades facilitó la depuración y el mantenimiento a lo largo del desarrollo. El uso del patrón Singleton para la conexión a base de datos y la gestión de sesión evitó inconsistencias en la ejecución. La herencia permitió tratar a todos los usuarios de forma uniforme con `Usuario`, mientras que el polimorfismo facilitó la diferenciación de comportamiento entre roles sin estructuras condicionales complejas.
-
-El proyecto sienta las bases para escalar hacia una plataforma más completa en materias futuras.
-
----
-
-> [← Desarrollo](Desarrollo) | [Inicio →](Home)
+El desarrollo de FitPlan demostró que los conceptos académicos de Diseño de Software tienen aplicación directa en proyectos reales. La arquitectura en capas facilitó la depuración, el patrón Singleton garantizó consistencia, y la herencia permitió extensibilidad sin modificar el código existente.
