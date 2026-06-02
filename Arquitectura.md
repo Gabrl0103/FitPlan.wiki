@@ -1,4 +1,4 @@
-# Arquitectura del Software — FitPlan v2.0
+# Arquitectura del Software — FitPlan 
 
 > [← Diagramas UML](Diagramas-UML) | [Base de Datos →](Base-de-Datos)
 
