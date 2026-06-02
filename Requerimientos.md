@@ -15,7 +15,7 @@
 
 Los requerimientos funcionales describen las capacidades que el sistema debe proveer al usuario.
 
-| ID | Requerimiento | Prioridad |
+| ID | Requerimiento |
 |---|---|---|
 | RF-01 | El sistema debe permitir el registro de nuevos usuarios con nombre, correo electrónico, contraseña y rol asignado. 
 | RF-02 | El sistema debe permitir el inicio de sesión mediante correo electrónico y contraseña, validando credenciales contra la base de datos. 
@@ -40,7 +40,7 @@ Los requerimientos funcionales describen las capacidades que el sistema debe pro
 
 Los requerimientos no funcionales describen las restricciones de calidad, rendimiento y diseño que debe cumplir el sistema.
 
-| ID | Requerimiento | Categoría |
+| ID | Requerimiento |
 |---|---|---|
 | RNF-01 | El sistema debe ejecutarse en cualquier equipo con Java 11 o superior instalado, sin configuración adicional. 
 | RNF-02 | El tiempo de respuesta para operaciones de lectura y escritura no debe superar los 2 segundos en condiciones normales de uso.
