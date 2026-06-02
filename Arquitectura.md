@@ -16,7 +16,7 @@ FitPlan implementa **arquitectura en capas** con **MVC**. Las dependencias fluye
 ├─────────────────────────────────────┤
 │      CAPA DE MODELO                 │  Entidades del dominio
 ├─────────────────────────────────────┤
-│      CAPA DE ACCESO A DATOS         │  SQL encapsulado
+│      CAPA DE ACCESO A DATOS         │  SQL
 ├─────────────────────────────────────┤
 │      CAPA DE INFRAESTRUCTURA        │  DatabaseConnection
 ├─────────────────────────────────────┤
