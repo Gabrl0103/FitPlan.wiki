@@ -12,7 +12,6 @@
 | [Historias de Usuario](Historias-de-Usuario) | 11 HU con criterios de aceptación |
 | [Diagramas UML](Diagramas-UML) | 5 vistas arquitectónicas con Mermaid |
 | [Arquitectura](Arquitectura) | MVC, capas, SOLID, patrones de diseño |
-| [Base de Datos](Base-de-Datos) | Modelo relacional, tablas, script SQL |
 | [Diseño de Interfaces](Diseño-de-Interfaces) | Wireframes y sistema de estilos |
 | [Desarrollo](Desarrollo) | Estructura, código, patrones implementados |
 | [Conclusiones](Conclusiones) | Resultados y mejoras futuras |
