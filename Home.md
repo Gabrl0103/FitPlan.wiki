@@ -12,7 +12,6 @@
 | [Historias de Usuario](Historias-de-Usuario) | 11 Historias de Usuario |
 | [Diagramas UML](Diagramas-UML) | 5 vistas hechas en Visual Paradigm |
 | [Arquitectura](Arquitectura) | MVC, capas, patrones de diseño |
-| [Desarrollo](Desarrollo) | Estructura, código, patrones implementados |
 | [Conclusiones](Conclusiones) | Resultados y mejoras futuras |
 
 ---
