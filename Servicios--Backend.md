@@ -5,8 +5,8 @@
 ---
 
 ## Descripción
+FitPlan implementa un backend en Java puro con MongoDB Atlas.
 
-FitPlan implementa un backend en Java puro con MongoDB Atlas. 
 ---
 
 ## Módulo de Autenticación — AuthService
