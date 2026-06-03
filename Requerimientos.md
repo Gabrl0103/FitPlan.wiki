@@ -1,54 +1,37 @@
-# Requerimientos
+# Requerimientos — FitPlan v2.0
 
-> [← Inicio](Home) | [Historias de Usuario →](Historias-de-Usuario)
-
----
-
-## Índice
-
-- [Requerimientos Funcionales](#requerimientos-funcionales)
-- [Requerimientos No Funcionales](#requerimientos-no-funcionales)
+> [← Home](Home) | [Historias de Usuario →](Historias-de-Usuario)
 
 ---
 
-## Requerimientos Funcionales
+## Requisitos Funcionales
 
-Los requerimientos funcionales describen las capacidades que el sistema debe proveer al usuario.
-
-| ID | Requerimiento | |
+| ID | Descripción | Prioridad |
 |---|---|---|
-| RF-01 | El sistema debe permitir el registro de nuevos usuarios con nombre, correo electrónico, contraseña y rol asignado. 
-| RF-02 | El sistema debe permitir el inicio de sesión mediante correo electrónico y contraseña, validando credenciales contra la base de datos. 
-| RF-03 | El sistema debe permitir al usuario registrar y editar su perfil físico: peso, altura, edad, género y objetivo físico. 
-| RF-04 | El sistema debe calcular automáticamente el Índice de Masa Corporal (IMC) a partir del peso y la altura registrados. 
-| RF-05 | El sistema debe generar una rutina de entrenamiento según el objetivo físico del usuario: ganar masa muscular, perder grasa o mejorar resistencia. 
-| RF-06 | Cada rutina generada debe contener: nombre del ejercicio, series, repeticiones, tiempo de descanso y grupo muscular trabajado. 
-| RF-07 | El sistema debe permitir al usuario consultar el historial de rutinas que le han sido asignadas, ordenadas por fecha descendente. 
-| RF-08 | El sistema debe permitir al usuario registrar mediciones corporales periódicas: peso actual, fecha y notas opcionales. 
-| RF-09 | El sistema debe mostrar una gráfica de evolución de peso a lo largo del tiempo usando los registros de progreso. 
-| RF-10 | El sistema debe mostrar estadísticas básicas del usuario: número de rutinas completadas, peso actual e IMC. 
-| RF-11 | El sistema debe permitir al administrador listar, activar y desactivar cuentas de usuario. 
-| RF-12 | El sistema debe permitir al administrador visualizar todos los usuarios registrados con su información básica. 
-| RF-13 | El sistema debe validar todos los formularios antes de procesar información: campos obligatorios, formatos correctos y rangos válidos. 
-| RF-14 | El sistema debe permitir el cierre de sesión seguro.
-| RF-15 | El sistema debe diferenciar la interfaz y las opciones disponibles según el rol del usuario autenticado (admin vs. usuario regular). 
-| RF-16 | El sistema debe permitir al usuario marcar una rutina como completada en el día actual. 
+| RF-01 | Registrar usuarios con correo y contraseña | Alta |
+| RF-02 | Autenticar usuarios con roles (admin / usuario) | Alta |
+| RF-03 | Gestionar perfil físico (peso, altura, edad, género, objetivo) | Alta |
+| RF-04 | Calcular IMC según estándar OMS | Alta |
+| RF-05 | Generar rutinas de entrenamiento por objetivo físico | Alta |
+| RF-06 | Seleccionar ejercicios aleatorios según objetivo | Media |
+| RF-07 | Marcar rutinas como completadas | Media |
+| RF-08 | Calcular recomendaciones nutricionales (Harris-Benedict) | Alta |
+| RF-09 | Registrar mediciones de progreso corporal | Media |
+| RF-10 | Consultar historial de progreso | Media |
+| RF-11 | Listar usuarios del sistema (admin) | Media |
+| RF-12 | Activar y desactivar cuentas de usuario (admin) | Media |
+| RF-13 | Persistir todos los datos en MongoDB Atlas | Alta |
+
 ---
 
-## Requerimientos No Funcionales
+## Requisitos No Funcionales
 
-Los requerimientos no funcionales describen las restricciones de calidad, rendimiento y diseño que debe cumplir el sistema.
-
-| ID | Requerimiento | |
-|---|---|---|
-| RNF-01 | El sistema debe ejecutarse en cualquier equipo con Java 11 o superior instalado, sin configuración adicional. 
-| RNF-02 | El tiempo de respuesta para operaciones de lectura y escritura no debe superar los 2 segundos en condiciones normales de uso.
-| RNF-03 | El sistema debe seguir el patrón de arquitectura MVC de forma consistente en todos sus módulos. 
-| RNF-04 | El código fuente debe estar organizado en paquetes que reflejen claramente la capa arquitectónica a la que pertenecen. 
-| RNF-05 | La interfaz gráfica debe ser desarrollada con JavaFX y seguir un diseño limpio, consistente y usable sin capacitación. 
-| RNF-06 | El sistema debe ser capaz de manejar hasta 10 usuarios registrados sin degradación en el rendimiento.
-| RNF-07 | La base de datos debe ser SQLite para facilitar la portabilidad sin necesidad de servidor externo. 
-| RNF-08 | El sistema debe aplicar principios de encapsulamiento, herencia y polimorfismo.
-
-
-> [← Inicio](Home) | [Historias de Usuario →](Historias-de-Usuario)
+| ID | Descripción |
+|---|---|
+| RNF-01 | Arquitectura en capas: model, repository, service |
+| RNF-02 | Persistencia usando MongoDB Atlas |
+| RNF-03 | Separación clara de responsabilidades por capa |
+| RNF-04 | Conexión a MongoDB mediante Singleton |
+| RNF-05 | Datos semilla al iniciar |
+| RNF-06 | Código mantenible y escalable |
+| RNF-07 | Compatible con Java 11 y Maven |
