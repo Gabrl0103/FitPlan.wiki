@@ -11,7 +11,6 @@
 | [Requerimientos](Requerimientos) | RF y RNF con tabla y prioridades |
 | [Historias de Usuario](Historias-de-Usuario) | 11 Historias de Usuario |
 | [Diagramas UML](Diagramas-UML) | 5 vistas hechas en Visual Paradigm |
-| [Arquitectura](Arquitectura) | MVC, capas, patrones de diseño |
 | [Conclusiones](Conclusiones) | Resultados y mejoras futuras |
 
 ---
