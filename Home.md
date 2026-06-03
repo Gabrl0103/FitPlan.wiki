@@ -18,7 +18,7 @@
 
 ## Descripción General
 
-**FitPlan** es un prototipo de aplicacion en Java que permite gestionar la condición física de forma estructurada. Registra datos físicos, genera rutinas personalizadas, calcula recomendaciones nutricionales con la fórmula de Harris-Benedict y hace seguimiento del progreso corporal.
+**FitPlan** es un prototipo de aplicacion en Java que permite gestionar la condición física de forma estructurada. Registra datos físicos, genera rutinas personalizadas, calcula recomendaciones nutricionales y hace seguimiento del progreso corporal.
 
 ---
 
