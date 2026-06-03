@@ -27,7 +27,7 @@
 | Tecnología | Versión | Uso |
 |---|---|---|
 | Java | 11 | Lenguaje principal |
-| MongoDB Atlas | Base de datos local |
+| MongoDB Atlas | Base de datos local | Base de datos |
 | Maven | 3.6+ | Build y dependencias |
 
 ---
