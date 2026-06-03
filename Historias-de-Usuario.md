@@ -1,6 +1,5 @@
 # Historias de Usuario — FitPlan 
 
-> [← Requerimientos](Requerimientos) | [Diagramas UML →](Diagramas-UML)
 
 ---
 
