@@ -1,102 +1,70 @@
- # Servicios Backend
+TEST 1 — Login Admin
+POST http://localhost:8081/api/auth/login
+json{
+    "correo": "admin@fitplan.com",
+    "contrasena": "admin123"
+}
+Copia el id que retorna
 
+TEST 2 — Registro Usuario
+POST http://localhost:8081/api/auth/registro
+json{
+    "nombre": "Gabriel",
+    "correo": "gabriel@fitplan.com",
+    "contrasena": "password123"
+}
+Copia el id que retorna — lo usarás en todos los siguientes
 
+TEST 3 — Login Usuario Regular
+POST http://localhost:8081/api/auth/login
+json{
+    "correo": "gabriel@fitplan.com",
+    "contrasena": "password123"
+}
 
----
+TEST 4 — Guardar Perfil Físico
+Reemplaza {id} con el id del TEST 2
+POST http://localhost:8081/api/usuarios/{id}/perfil
+json{
+    "peso": 72.5,
+    "altura": 175.0,
+    "edad": 20,
+    "genero": "Masculino",
+    "objetivo": "MASA_MUSCULAR"
+}
+Debe retornar IMC y clasificación
 
-## Descripción
-FitPlan implementa un backend en Java puro con MongoDB Atlas.
+TEST 5 — Generar Rutina
+POST http://localhost:8081/api/rutinas/generar
+json{
+    "usuarioId": "ID_DEL_TEST_2",
+    "objetivo": "MASA_MUSCULAR"
+}
+Copia el id de la rutina que retorna
 
----
+TEST 6 — Marcar Rutina Completada
+Reemplaza {id} con el id de la rutina del TEST 5
+PUT http://localhost:8081/api/rutinas/{id}/completar
+Sin body.
 
-## Módulo de Autenticación — AuthService
+TEST 7 — Recomendación Nutricional
+Reemplaza {id} con el id del usuario del TEST 2
+GET http://localhost:8081/api/nutricion/{id}
+Sin body.
 
-| Operación | Método | Descripción | Parámetros |
-|---|---|---|---|
-| Login | `login()` | Autentica usuario, retorna objeto Usuario o null | correo, contrasena |
-| Registro | `registrar()` | Crea cuenta nueva de usuario regular | nombre, correo, contrasena |
+TEST 8 — Registrar Progreso
+POST http://localhost:8081/api/progreso
+json{
+    "usuarioId": "ID_DEL_TEST_2",
+    "peso": 72.5,
+    "notas": "Primera medicion"
+}
 
-**Validaciones:**
-- Correo único en el sistema
-- Contraseña mínimo 8 caracteres
+TEST 9 — Panel Admin — Listar Usuarios
+GET http://localhost:8081/api/admin/usuarios
+Sin body.
 
-
----
-
-## Módulo de Usuario — UsuarioService
-
-| Operación | Método | Descripción | Parámetros |
-|---|---|---|---|
-| Guardar perfil | `guardarPerfil()` | Crea o actualiza perfil físico | usuarioId, peso, altura, edad, genero, objetivo |
-| Obtener perfil | `obtenerPerfil()` | Retorna perfil físico del usuario | usuarioId |
-
-**Validaciones:**
-- Peso: 30–300 kg
-- Altura: 100–250 cm
-- Edad: 10–100 años
-
----
-
-## Módulo de Rutinas — RutinaService
-
-| Operación | Método | Descripción | Parámetros |
-|---|---|---|---|
-| Generar rutina | `generarRutina()` | Genera rutina con 6 ejercicios aleatorios | usuarioId, objetivo |
-| Obtener historial | `obtenerHistorial()` | Lista todas las rutinas del usuario | usuarioId |
-| Marcar completada | `marcarCompletada()` | Marca una rutina como completada | rutinaId |
-| Total completadas | `obtenerTotalCompletadas()` | Cuenta rutinas completadas | usuarioId |
-
-**Objetivos disponibles:**
-- `MASA_MUSCULAR` — Ganar masa muscular
-- `PERDER_GRASA` — Perder grasa
-- `RESISTENCIA` — Mejorar resistencia
-
----
-
-## Módulo de Nutrición — NutricionService
-
-| Operación | Método | Descripción | Parámetros |
-|---|---|---|---|
-| Calcular recomendación | `calcularRecomendacion()` | Calcula macros diarios según perfil | perfilFisico |
-
-**Fórmula Harris-Benedict:**
-```
-Masculino: TMB = 88.36 + (13.4 × peso) + (4.8 × altura) - (5.7 × edad)
-Femenino:  TMB = 447.6 + (9.2 × peso)  + (3.1 × altura) - (4.3 × edad)
-Calorías diarias = TMB × 1.55 + ajuste por objetivo
-```
-
-**Retorna:** calorías, proteínas (g), carbohidratos (g), grasas (g)
-
----
-
-## Módulo de Progreso — ProgressService
-
-| Operación | Método | Descripción | Parámetros |
-|---|---|---|---|
-| Registrar medición | `registrarMedicion()` | Guarda peso del día | usuarioId, peso, notas |
-| Obtener historial | `obtenerHistorial()` | Lista todos los registros | usuarioId |
-| Últimos registros | `obtenerUltimosRegistros()` | Lista los N más recientes | usuarioId, cantidad |
-
----
-
-## Módulo de Administración — AdminService
-
-| Operación | Método | Descripción | Parámetros |
-|---|---|---|---|
-| Listar usuarios | `listarUsuarios()` | Retorna todos los usuarios | — |
-| Activar usuario | `activarUsuario()` | Activa una cuenta | usuarioId |
-| Desactivar usuario | `desactivarUsuario()` | Desactiva una cuenta | usuarioId |
-
----
-
-## Colecciones MongoDB Atlas
-
-| Colección | Descripción | Documentos principales |
-|---|---|---|
-| `usuarios` | Cuentas del sistema | id, nombre, correo, contrasena (hash), rol, activo |
-| `perfiles_fisicos` | Datos físicos por usuario | usuarioId, peso, altura, edad, genero, objetivo |
-| `ejercicios` | Catálogo de 18 ejercicios | nombre, series, reps, descanso, grupo, objetivo |
-| `rutinas` | Rutinas generadas | usuarioId, nombre, objetivo, fecha, completada, ejercicioIds |
-| `registros_progreso` | Historial de peso | usuarioId, fecha, peso, notas |
-
+TEST 10 — Desactivar Usuario
+Reemplaza {id} con el id del usuario del TEST 2
+PUT http://localhost:8081/api/admin/usuarios/{id}/desactivar
+Sin body.
