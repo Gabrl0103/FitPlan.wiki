@@ -1,6 +1,6 @@
 # Requerimientos — FitPlan 
 
-> [← Home](Home) |
+
 ---
 
 ## Requisitos Funcionales
