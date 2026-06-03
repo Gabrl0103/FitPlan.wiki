@@ -1,6 +1,6 @@
 # Diagramas UML
 
-> [← Historias de Usuario](Historias-de-Usuario) | [Arquitectura →](Arquitectura)
+> [← Historias de Usuario](Historias-de-Usuario) | [Endpoints API REST →](Endpoints API REST)
 
 ---
 
