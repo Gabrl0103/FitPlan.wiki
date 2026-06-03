@@ -7,11 +7,11 @@
 ## Índice
 
 - [Vista de Contexto](#vista-de-contexto)
-- [Vista Funcional — Diagrama de Componentes](#vista-funcional--diagrama-de-componentes)
-- [Vista Lógica — Diagrama de Clases](#vista-lógica--diagrama-de-clases)
-- [Vista de Desarrollo — Diagrama de Paquetes](#vista-de-desarrollo--diagrama-de-paquetes)
+- [Vista Funcional](#vista-funcional--diagrama-de-componentes)
+- [Vista Lógica](#vista-lógica--diagrama-de-clases)
+- [Vista de Desarrollo](#vista-de-desarrollo--diagrama-de-paquetes)
 - [Vista de Despliegue](#vista-de-despliegue)
-- [Archivos XMI para Visual Paradigm](#archivos-xmi-para-visual-paradigm)
+
 
 ---
 
