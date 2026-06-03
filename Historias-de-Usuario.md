@@ -1,4 +1,4 @@
-# Historias de Usuario — FitPlan v2.0
+# Historias de Usuario — FitPlan 
 
 > [← Requerimientos](Requerimientos) | [Diagramas UML →](Diagramas-UML)
 
