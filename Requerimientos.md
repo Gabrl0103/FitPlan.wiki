@@ -1,5 +1,6 @@
-# Requerimientos — FitPlan 
+# Requerimientos — FitPlan v2.0
 
+> [← Home](Home) | [Historias de Usuario →](Historias-de-Usuario)
 
 ---
 
@@ -30,7 +31,8 @@
 | RNF-01 | Arquitectura en capas: model, repository, service |
 | RNF-02 | Persistencia usando MongoDB Atlas |
 | RNF-03 | Separación clara de responsabilidades por capa |
-| RNF-04 | Conexión a MongoDB mediante Singleton |
-| RNF-05 | Datos semilla al iniciar |
-| RNF-06 | Código mantenible y escalable |
-| RNF-07 | Compatible con Java 11 y Maven |
+| RNF-04 | Contraseñas cifradas con SHA-256 |
+| RNF-05 | Conexión a MongoDB mediante Singleton |
+| RNF-06 | Datos semilla idempotentes al iniciar |
+| RNF-07 | Código mantenible y escalable |
+| RNF-08 | Compatible con Java 11 y Maven |
