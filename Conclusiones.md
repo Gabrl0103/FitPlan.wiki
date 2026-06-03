@@ -12,10 +12,8 @@ FitPlan cumple todos los requerimientos funcionales y no funcionales:
 | Perfil físico con cálculo de IMC | Completado |
 | Generación de rutinas por objetivo | Completado |
 | Recomendaciones nutricionales Harris-Benedict | Completado |
-| Seguimiento de progreso con gráfica | Completado |
 | Panel de administración | Completado |
 | Patrón MVC en toda la arquitectura | Completado |
-| Persistencia SQLite | Completado |
 
 ---
 
