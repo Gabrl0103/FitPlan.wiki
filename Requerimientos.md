@@ -1,4 +1,4 @@
-# Requerimientos — FitPlan v2.0
+# Requerimientos — FitPlan 
 
 > [← Home](Home) | [Historias de Usuario →](Historias-de-Usuario)
 
