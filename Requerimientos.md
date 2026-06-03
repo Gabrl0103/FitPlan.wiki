@@ -1,7 +1,6 @@
 # Requerimientos — FitPlan 
 
-> [← Home](Home) | [Historias de Usuario →](Historias-de-Usuario)
-
+> [← Home](Home) |
 ---
 
 ## Requisitos Funcionales
