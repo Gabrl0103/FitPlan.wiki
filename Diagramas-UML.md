@@ -1,6 +1,6 @@
 # Diagramas UML
 
-> [← Historias de Usuario](Historias-de-Usuario) |
+
 
 ---
 
