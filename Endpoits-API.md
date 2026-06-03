@@ -1,9 +1,5 @@
 # Endpoints — API Backend FitPlan v2.0
 
-> [← Historias de Usuario](Historias-de-Usuario) | [Arquitectura →](Arquitectura)
-
----
-
 ## Descripción
 
 FitPlan implementa un backend en Java puro con MongoDB Atlas. Los servicios están organizados por módulo y pueden ser consumidos directamente o expuestos como API REST en una versión futura.
