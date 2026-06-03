@@ -100,31 +100,3 @@ Calorías diarias = TMB × 1.55 + ajuste por objetivo
 | `rutinas` | Rutinas generadas | usuarioId, nombre, objetivo, fecha, completada, ejercicioIds |
 | `registros_progreso` | Historial de peso | usuarioId, fecha, peso, notas |
 
----
-
-## Ejemplo de Documento MongoDB
-
-### Colección `usuarios`
-```json
-{
-  "_id": "ObjectId('...')",
-  "nombre": "Gabriel",
-  "correo": "gabriel@ejemplo.com",
-  "contrasena": "ef92b778bafe771e...",
-  "rol": "usuario",
-  "activo": true
-}
-```
-
-### Colección `rutinas`
-```json
-{
-  "_id": "ObjectId('...')",
-  "usuarioId": "...",
-  "nombre": "Rutina Ganar masa muscular - 2026-06-02",
-  "objetivo": "MASA_MUSCULAR",
-  "fechaCreacion": "2026-06-02",
-  "completada": true,
-  "ejercicioIds": ["...", "...", "...", "...", "...", "..."]
-}
-```
