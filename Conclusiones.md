@@ -1,6 +1,6 @@
 # Conclusiones — FitPlan 
 
-> [← Arquitectura](Arquitectura)
+
 
 ---
 
