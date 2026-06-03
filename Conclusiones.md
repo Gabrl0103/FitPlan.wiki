@@ -73,8 +73,10 @@ TEST 7  — Nutrición 3041 kcal calculada    ✓
 TEST 8  — 3 registros de progreso          ✓
 TEST 9  — Panel admin 3 usuarios listados  ✓
 TEST 10 — Activar / Desactivar usuario     ✓
+```
+---
 
-IMAGENES
+## IMAGENES
 1.
 <img width="394" height="138" alt="image" src="https://github.com/user-attachments/assets/5f2106b8-a096-4752-a3ba-33197ea4ab58" />
 
@@ -106,8 +108,6 @@ IMAGENES
 10.
 <img width="512" height="106" alt="image" src="https://github.com/user-attachments/assets/423281bb-646f-4fad-8a10-d2020184c91a" />
 
-
-```
 
 ---
 
