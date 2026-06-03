@@ -27,35 +27,11 @@
 | Tecnología | Versión | Uso |
 |---|---|---|
 | Java | 11 | Lenguaje principal |
-| SQLite | 3.43.0 | Base de datos local |
+| MongoDB Atlas | Base de datos local |
 | Maven | 3.6+ | Build y dependencias |
 
 ---
 
-## Patrones de Diseño
 
-| Patrón | Clase(s) |
-|---|---|
-| MVC | Toda la arquitectura |
-| Singleton | DatabaseConnection, SessionManager, ViewManager |
-| Factory Method | UsuarioDAO.mapearUsuario() |
-| Value Object | RecomendacionNutricional |
-| Template Method | Usuario (abstracta) |
 
----
-
-## Credenciales por Defecto
-
-| Rol | Correo | Contraseña |
-|---|---|---|
-| Administrador | admin@fitplan.com | admin123 |
-
----
-
-## Cómo Ejecutar
-
-```bash
-cd fitplan/
-mvn clean javafx:run
-```
 
