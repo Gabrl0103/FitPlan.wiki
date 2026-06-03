@@ -1,6 +1,6 @@
  # Endpoints — API Backend FitPlan 
 
-> [← Historias de Usuario](Historias-de-Usuario) |
+
 
 ---
 
